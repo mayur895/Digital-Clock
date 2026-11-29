@@ -1,4 +1,4 @@
-console.log("hey this  is  yes my  fhbbfgiyhpol';")
+console.log("hey this  is  yes my  fhbbfgiyhpolhyjhtg';")
 
 let hrs=document.getElementById("hrs")
 let min=document.getElementById("min")
